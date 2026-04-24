@@ -1,14 +1,12 @@
 import React from "react";
+import { Link } from "react-router-dom"; // Import Link from react-router-dom
 
 function Pricing() {
   return (
     <div className="container py-4 py-md-5">
-
       <div className="row align-items-center">
-
         {/* Left Content */}
         <div className="col-12 col-lg-5 mb-4 mb-lg-0 px-3 px-md-4">
-          
           <h1 className="mb-3 fs-4 fs-md-2">
             Unbeatable pricing
           </h1>
@@ -18,15 +16,15 @@ function Pricing() {
             in India. Flat fees and no hidden charges.
           </p>
 
-          <a href="#" style={{ textDecoration: "none" }}>
+          {/* href="#" ki jagah to="/pricing" ka use karein */}
+          <Link to="/pricing" style={{ textDecoration: "none" }}>
             See Pricing <i className="fa-solid fa-arrow-right ms-1"></i>
-          </a>
+          </Link>
         </div>
 
         {/* Right Cards */}
         <div className="col-12 col-lg-7">
           <div className="row text-center">
-
             {/* Card 1 */}
             <div className="col-12 col-sm-6 mb-4">
               <div className="border rounded-3 p-4 h-100 shadow-sm">
@@ -46,10 +44,8 @@ function Pricing() {
                 </p>
               </div>
             </div>
-
           </div>
         </div>
-
       </div>
     </div>
   );
