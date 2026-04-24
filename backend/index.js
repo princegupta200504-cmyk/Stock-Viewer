@@ -198,13 +198,15 @@ app.use(cookieParser());
 app.use(cors({
   origin: [
     "http://localhost:3000",
-    "http://localhost:3003"
+    "http://localhost:3003",
+    "https://stock-viewer-2uhw.vercel.app",
+    "https://stock-viewer-navy.vercel.app"
   ],
   credentials: true
 }));
 
 // ==========================
-// 🟢 HEALTH CHECK (IMPORTANT FOR RENDER)
+// 🟢 HEALTH CHECK (IMPORTANT FOR RENDEcdR)
 // ==========================
 app.get("/", (req, res) => {
   res.send("Backend is running 🚀");
