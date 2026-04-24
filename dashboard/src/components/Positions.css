@@ -1,0 +1,50 @@
+/* CONTAINER */
+.positions-container {
+  padding: 15px;
+}
+
+/* TITLE */
+.title {
+  margin-bottom: 15px;
+}
+
+/* TABLE WRAPPER (🔥 IMPORTANT) */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* TABLE */
+.positions-table {
+  width: 100%;
+  min-width: 650px; /* prevents breaking */
+  border-collapse: collapse;
+}
+
+.positions-table th,
+.positions-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* COLORS */
+.profit {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.loss {
+  color: #dc3545;
+  font-weight: 500;
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 768px) {
+  .positions-table th,
+  .positions-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
