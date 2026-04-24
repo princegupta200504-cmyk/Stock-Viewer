@@ -11,6 +11,9 @@ const Login = () => {
 
   const [loading, setLoading] = useState(false);
 
+    const API_URL = "https://stock-viewer-8c1h.onrender.com";
+
+
   const handleChange = (e) => {
     setForm({
       ...form,
@@ -25,7 +28,7 @@ const Login = () => {
       setLoading(true);
 
       await axios.post(
-        `${process.env.REACT_APP_API_URL}/login`,
+        `${API_URL}/login`,
         form,
         { withCredentials: true }
       );

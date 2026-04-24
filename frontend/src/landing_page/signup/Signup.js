@@ -9,6 +9,8 @@ const Signup = () => {
     username: "",
     password: "",
   });
+ 
+  const API_URL = "https://stock-viewer-8c1h.onrender.com";
 
   const handleChange = (e) => {
     setForm({
@@ -22,7 +24,7 @@ const Signup = () => {
 
     try {
       await axios.post(
-        `${process.env.REACT_APP_API_URL}/user`,
+        `${API_URL}/user`,
         form,
         { withCredentials: true }
       );
