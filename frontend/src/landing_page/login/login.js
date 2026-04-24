@@ -33,7 +33,7 @@ const Login = () => {
         { withCredentials: true }
       );
 
-      window.location.href = process.env.REACT_APP_DASHBOARD_URL;
+      window.location.href = 'https://stock-viewer-navy.vercel.app';
 
     } catch (err) {
       alert(err.response?.data?.message || "Login failed");
