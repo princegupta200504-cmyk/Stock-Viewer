@@ -1,14 +1,14 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function Stats() {
   return (
     <div className="container py-4 py-md-5">
-
       <div className="row align-items-center">
 
         {/* Left Content */}
         <div className="col-12 col-lg-6 mb-4 mb-lg-0 px-3 px-md-4">
-          
+
           <h1 className="fs-4 fs-md-2 mb-4">
             Trust with Confidence
           </h1>
@@ -49,16 +49,16 @@ function Stats() {
 
           {/* Links */}
           <div className="d-flex flex-column flex-sm-row justify-content-center gap-3">
-            
-            <a href="#" style={{ textDecoration: "none" }}>
+
+            <Link to="/products" style={{ textDecoration: "none" }}>
               Explore our products
               <i className="fa-solid fa-arrow-right ms-1"></i>
-            </a>
+            </Link>
 
-            <a href="#" style={{ textDecoration: "none" }}>
+            <Link to="/kite-demo" style={{ textDecoration: "none" }}>
               Try Kite demo
               <i className="fa-solid fa-arrow-right ms-1"></i>
-            </a>
+            </Link>
 
           </div>
 

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function Hero() {
   return (
@@ -16,10 +17,10 @@ function Hero() {
 
         <p className="mt-3 mb-4 mb-md-5">
           Check out our{" "}
-          <a href="#" style={{ textDecoration: "none" }}>
+          <Link to="/investments" style={{ textDecoration: "none" }}>
             investment offerings{" "}
             <i className="fa-solid fa-arrow-right ms-1"></i>
-          </a>
+          </Link>
         </p>
 
       </div>
