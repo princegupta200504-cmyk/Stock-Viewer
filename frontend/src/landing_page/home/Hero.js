@@ -1,9 +1,11 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 
 function Hero() {
+  const navigate = useNavigate();
+
   return (
     <div className="container py-4 py-md-5 mb-4 mb-md-5">
-      
       <div className="row text-center justify-content-center">
 
         {/* Image */}
@@ -33,7 +35,10 @@ function Hero() {
 
         {/* Button */}
         <div className="col-12">
-          <button className="btn btn-primary px-4 py-2 fs-6 fs-md-5">
+          <button
+            className="btn btn-primary px-4 py-2 fs-6 fs-md-5"
+            onClick={() => navigate("/signup")}
+          >
             Sign up for free
           </button>
         </div>
